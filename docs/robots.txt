@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://attari-traders.github.io/Company-Website/sitemap.xml

@@ -1,0 +1,5789 @@
+{
+ "groups": [
+  {
+   "n": 1,
+   "name": "Hand and Foot Plates",
+   "sub": "2 / 2.4 / 2.7 mm locking plates",
+   "items": [
+    {
+     "id": "1.1",
+     "name": "2/2.4/2.7 mm Locking Compression Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Material",
+       "SS316L, titanium (Grade 5)"
+      ]
+     ],
+     "img": [
+      511,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "1.2",
+     "name": "2/2.4/2.7 mm Locking Adaptation Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Material",
+       "SS316L, titanium (Grade 5)"
+      ]
+     ],
+     "img": [
+      520,
+      177
+     ],
+     "illustration": false
+    },
+    {
+     "id": "1.3",
+     "name": "2/2.4/2.7 mm Locking T Adaptation Plate, 3 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Material",
+       "SS316L, titanium (Grade 5)"
+      ]
+     ],
+     "img": [
+      375,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "1.4",
+     "name": "2/2.4/2.7 mm Locking T Adaptation Plate, 2 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Material",
+       "SS316L, titanium (Grade 5)"
+      ]
+     ],
+     "img": [
+      336,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "1.5",
+     "name": "2/2.4/2.7 mm Locking Y Adaptation Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Material",
+       "SS316L, titanium (Grade 5)"
+      ]
+     ],
+     "img": [
+      520,
+      249
+     ],
+     "illustration": false
+    },
+    {
+     "id": "1.6",
+     "name": "2/2.4/2.7 mm Locking Condylar Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Material",
+       "SS316L, titanium (Grade 5)"
+      ]
+     ],
+     "img": [
+      520,
+      175
+     ],
+     "illustration": false
+    },
+    {
+     "id": "1.7",
+     "name": "2/2.4/2.7 mm Locking L Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 4"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      185,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "1.8",
+     "name": "2/2.4/2.7 mm Locking L Plate, Angled",
+     "specs": [
+      [
+       "Holes",
+       "3, 4"
+      ],
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      262
+     ],
+     "illustration": true
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "name": "Distal Radius Plates",
+   "sub": "2.7 mm locking plates",
+   "items": [
+    {
+     "id": "2.1",
+     "name": "2.7 mm Variable Angle Locking Two Column Volar Distal Radius Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      290
+     ],
+     "illustration": false
+    },
+    {
+     "id": "2.2",
+     "name": "2.7 mm Locking Dorsal Distal Radius Straight Plate",
+     "specs": [
+      [
+       "Holes",
+       "5, 6"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      80
+     ],
+     "illustration": true
+    },
+    {
+     "id": "2.3",
+     "name": "2.7 mm Locking Volar Column Distal Radius Plate, 9/8 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      394
+     ],
+     "illustration": false
+    },
+    {
+     "id": "2.4",
+     "name": "2.7 mm Locking Dorsal Distal Radius T Plate, 3 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      300
+     ],
+     "illustration": false
+    },
+    {
+     "id": "2.5",
+     "name": "2.7 mm Locking Volar Long Distal Radius Plate, 4 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "8, 10, 12"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      461,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "2.6",
+     "name": "2.7 mm Locking Volar Extra-Articular Distal Radius Plate, 4 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      282
+     ],
+     "illustration": true
+    },
+    {
+     "id": "2.7",
+     "name": "2.7 mm Locking Volar Extra-Articular Distal Radius Plate, 5 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      328
+     ],
+     "illustration": true
+    },
+    {
+     "id": "2.8",
+     "name": "2.7 mm Locking Volar Juxta-Articular Distal Radius Plate, 5 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      311
+     ],
+     "illustration": false
+    },
+    {
+     "id": "2.9",
+     "name": "2.7 mm Locking Volar Distal Radius Buttress Plate, 5 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      327
+     ],
+     "illustration": true
+    },
+    {
+     "id": "2.10",
+     "name": "2.7 mm Locking Dorsal Distal Radius L Plate, 2 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      465,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "2.11",
+     "name": "2.7 mm Locking Proximal Radius Radial Head Rim Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 3, 4"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      142
+     ],
+     "illustration": false
+    },
+    {
+     "id": "2.12",
+     "name": "2.7 mm Locking Proximal Radius Radial Head Neck Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 3, 4"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      155
+     ],
+     "illustration": false
+    }
+   ],
+   "note": "Also in this range: 2.7 mm Locking Dorsal Distal Radius L Plate, 3 Head Holes, and L Plate, Oblique."
+  },
+  {
+   "n": 3,
+   "name": "2.7 mm Locking Plates",
+   "sub": "Mini fragment system",
+   "items": [
+    {
+     "id": "3.1",
+     "name": "2.7 mm Locking Compression Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8, 10, 12, 14"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      97
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.2",
+     "name": "2.7 mm Locking Reconstruction Plate Straight",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      470,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.3",
+     "name": "2.7 mm Locking Reconstruction Plate Curved",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      412,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.4",
+     "name": "2.7 mm Locking Reconstruction Plate Straight, Low Profile",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      220
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.5",
+     "name": "2.7 mm Locking Reconstruction Plate Curved, Low Profile",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      111
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.6",
+     "name": "2.7 mm Locking T Plate, 2 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      198
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.7",
+     "name": "2.7 mm Locking T Plate, 3 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      437,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.8",
+     "name": "2.7 mm Locking T Plate Angled, 3 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      288,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.9",
+     "name": "2.7 mm Locking One Third Tubular Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16, 18"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      87
+     ],
+     "illustration": false
+    },
+    {
+     "id": "3.10",
+     "name": "2.7 mm Locking Pediatric Hip Plate",
+     "specs": [
+      [
+       "Angle (holes)",
+       "100° (3), 110° (3), 120° (4), 130° (3, 5, 7), 150° (3)"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      198
+     ],
+     "illustration": true
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "name": "3.5 mm Locking Plates",
+   "sub": "Small fragment system",
+   "items": [
+    {
+     "id": "4.1",
+     "name": "3.5 mm Locking Compression Plate, Low Contact",
+     "specs": [
+      [
+       "Holes",
+       "6, 7, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      511,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.2",
+     "name": "3.5 mm Locking Reconstruction Plate Straight",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7 / 3.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      418
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.3",
+     "name": "3.5 mm Locking Reconstruction Plate Curved",
+     "specs": [
+      [
+       "Holes",
+       "6, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7 / 3.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      168
+     ],
+     "illustration": true
+    },
+    {
+     "id": "4.4",
+     "name": "3.5 mm Locking Reconstruction Plate Straight, Low Profile",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7 / 3.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      368
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.5",
+     "name": "3.5 mm Locking Reconstruction Plate Curved, Low Profile",
+     "specs": [
+      [
+       "Holes",
+       "6, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7 / 3.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      141
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.6",
+     "name": "3.5 mm Locking One Third Tubular Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7 / 3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      473,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.7",
+     "name": "3.5 mm Locking T Plate, 3 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      405
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.8",
+     "name": "3.5 mm Locking T Plate Angled, 3 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      399
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.9",
+     "name": "3.5 mm Locking T Plate, 4 Head Holes",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6, 7, 8"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      427,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.10",
+     "name": "3.5 mm Locking Superior Anterior Clavicle Plate",
+     "specs": [
+      [
+       "Holes",
+       "6, 7, 8"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      136
+     ],
+     "illustration": true
+    },
+    {
+     "id": "4.11",
+     "name": "2.7/3.5 mm Locking Superior Anterior Clavicle Plate, Lateral Extension",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7, 8"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      418,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.12",
+     "name": "3.5 mm Locking Clavicle Hook Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 5, 6, 7"
+      ],
+      [
+       "Hook depth (mm)",
+       "12 / 15 / 18"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      438,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.13",
+     "name": "3.5 mm Locking Medial Distal Tibia Plate with Tab",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      393
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.14",
+     "name": "3.5 mm Locking Medial Distal Tibia Plate without Tab",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      254
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.15",
+     "name": "3.5 mm Locking Proximal Tibia Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      125
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.16",
+     "name": "3.5 mm Locking Medial Proximal Tibia Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 18"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      412
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.17",
+     "name": "3.5 mm Locking Posteromedial Proximal Tibia Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 4, 6, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      436,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.18",
+     "name": "3.5 mm Proximal Humerus Locking Plate (PHILOS type)",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6, 7, 8, 9, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "2.7 / 3.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      121
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.19",
+     "name": "2.7/3.5 mm Locking Dorsolateral Distal Humerus Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 5, 7, 9, 11, 13"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      368
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.20",
+     "name": "2.7/3.5 mm Locking Dorsolateral Distal Humerus Plate with Support",
+     "specs": [
+      [
+       "Holes",
+       "3, 5, 7, 9, 11, 13"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      427
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.21",
+     "name": "2.7/3.5 mm Locking Medial Distal Humerus Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 5, 7, 9, 11, 13"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      115
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.22",
+     "name": "3.5 mm Locking Extra-Articular Distal Humerus Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      388
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.23",
+     "name": "3.5 mm Locking Calcaneal Plate",
+     "specs": [
+      [
+       "Length (mm)",
+       "69, 76"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      354
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.24",
+     "name": "3.5 mm Locking Hook Plate",
+     "specs": [
+      [
+       "Holes",
+       "3"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      357
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.25",
+     "name": "3.5 mm Locking Olecranon Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 4, 6, 8, 10, 12"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      183
+     ],
+     "illustration": true
+    },
+    {
+     "id": "4.26",
+     "name": "2.7/3.5 mm Locking Lateral Distal Fibula Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6, 7"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      125
+     ],
+     "illustration": true
+    },
+    {
+     "id": "4.27",
+     "name": "3.5 mm Locking Anterolateral Distal Tibia Plate",
+     "specs": [
+      [
+       "Holes",
+       "5, 7, 9, 11, 13, 15, 17"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      274
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.28",
+     "name": "2.7/3.5 mm Locking Wrist Fusion Plate",
+     "specs": [
+      [
+       "Holes",
+       "8"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Bend",
+       "Standard, short, straight"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      424,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.29",
+     "name": "3.5 mm Locking Pediatric Hip Plate",
+     "specs": [
+      [
+       "Angle (holes)",
+       "100° (3), 110° (3), 120° (4), 130° (3, 5, 7), 150° (3)"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      198
+     ],
+     "illustration": true
+    },
+    {
+     "id": "4.30",
+     "name": "Eight Plate",
+     "specs": [
+      [
+       "Length (mm)",
+       "12, 16, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      406,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "4.31",
+     "name": "3.5 mm Locking Pilon Plate",
+     "specs": [
+      [
+       "Holes",
+       "7, 8"
+      ],
+      [
+       "Diameter (mm)",
+       "3.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      364
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "name": "4.5 / 5 mm Locking Plates",
+   "sub": "Large fragment system",
+   "items": [
+    {
+     "id": "5.1",
+     "name": "4.5/5 mm Locking Narrow Compression Plate, Low Contact",
+     "specs": [
+      [
+       "Holes",
+       "6, 7, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      319
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.2",
+     "name": "4.5/5 mm Locking Broad Compression Plate, Low Contact",
+     "specs": [
+      [
+       "Holes",
+       "6, 7, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      506,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.3",
+     "name": "4.5/5 mm Locking Reconstruction Plate Straight",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      344
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.4",
+     "name": "4.5/5 mm Locking Reconstruction Plate Curved",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14, 16, 18, 20"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      170
+     ],
+     "illustration": true
+    },
+    {
+     "id": "5.5",
+     "name": "4.5/5 mm Locking T Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      165
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.6",
+     "name": "4.5/5 mm Locking T Buttress Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6, 8, 10"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      262
+     ],
+     "illustration": true
+    },
+    {
+     "id": "5.7",
+     "name": "4.5/5 mm Locking Proximal Tibia Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      386
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.8",
+     "name": "4.5/5 mm Locking Proximal Lateral Tibia Plate",
+     "specs": [
+      [
+       "Holes",
+       "5, 7, 9, 11, 13"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      385,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.9",
+     "name": "4.5/5 mm Locking Medial Proximal Tibia Plate",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8, 10, 12, 14"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      412
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.10",
+     "name": "4.5/5 mm Locking Distal Femoral Plate",
+     "specs": [
+      [
+       "Holes",
+       "5, 7, 9, 11, 13"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      116
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.11",
+     "name": "4.5/5 mm Locking Proximal Femoral Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 4, 6, 8, 10, 12, 14, 16"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      137
+     ],
+     "illustration": true
+    },
+    {
+     "id": "5.12",
+     "name": "4.5/5 mm Locking Proximal Femoral Hook Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 4, 6, 8, 10, 12, 14, 16, 18"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      394
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.13",
+     "name": "4.5/5 mm Locking Condylar Femoral Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 4, 6, 8, 10, 12, 14, 16, 18"
+      ],
+      [
+       "Diameter (mm)",
+       "4.5 / 5"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      119
+     ],
+     "illustration": false
+    },
+    {
+     "id": "5.14",
+     "name": "5 mm Locking Pediatric Hip Plate",
+     "specs": [
+      [
+       "Angle (holes)",
+       "100° (3), 110° (3), 120° (3), 135° (3, 7, 8)"
+      ],
+      [
+       "Diameter (mm)",
+       "5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      310
+     ],
+     "illustration": false
+    }
+   ],
+   "note": "Locking DHS, DCS and trochanter stabilizing plates are in chapter 6."
+  },
+  {
+   "n": 6,
+   "name": "DHS, DCS and Angle Plates",
+   "sub": "Dynamic hip and condylar fixation",
+   "items": [
+    {
+     "id": "6.1",
+     "name": "Locking DHS Plate, 5 mm",
+     "specs": [
+      [
+       "Holes",
+       "3–20"
+      ],
+      [
+       "Angle",
+       "130° / 135° / 140° / 145°"
+      ],
+      [
+       "Barrel (mm)",
+       "38, 25"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      116
+     ],
+     "illustration": false
+    },
+    {
+     "id": "6.2",
+     "name": "DHS Plate",
+     "specs": [
+      [
+       "Holes",
+       "3–20"
+      ],
+      [
+       "Angle",
+       "130° / 135° / 140° / 145°"
+      ],
+      [
+       "Barrel (mm)",
+       "38, 25"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      369
+     ],
+     "illustration": false
+    },
+    {
+     "id": "6.3",
+     "name": "Locking Trochanter Stabilizing Plate for DHS",
+     "specs": [
+      [
+       "Length (mm)",
+       "130"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      348
+     ],
+     "illustration": false
+    },
+    {
+     "id": "6.4",
+     "name": "Locking DCS Plate, 95°",
+     "specs": [
+      [
+       "Holes",
+       "6–20"
+      ],
+      [
+       "Angle",
+       "95°"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      376
+     ],
+     "illustration": false
+    },
+    {
+     "id": "6.5",
+     "name": "DCS Plate, 95°",
+     "specs": [
+      [
+       "Holes",
+       "6–20"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      145
+     ],
+     "illustration": false
+    },
+    {
+     "id": "6.6",
+     "name": "Condylar Plate, 95°",
+     "specs": [
+      [
+       "Holes",
+       "5–20"
+      ],
+      [
+       "Blade length (mm)",
+       "50 / 60 / 70 / 80"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      187,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "6.7",
+     "name": "Angled Blade Plate, 130°",
+     "specs": [
+      [
+       "Holes",
+       "4–12"
+      ],
+      [
+       "Blade length (mm)",
+       "60 / 70 / 80 / 90 / 100"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      433
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "name": "Bone Screws",
+   "sub": "Cortical, cancellous, cannulated and special screws",
+   "items": [
+    {
+     "id": "7.1",
+     "name": "Locking Cortical Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7 / 3.5 / 5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      358
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.2",
+     "name": "Cortical Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2 / 2.4 / 2.7 / 3.5 / 4.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      255
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.3",
+     "name": "Locking Cancellous Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "3.5 / 4 / 5 / 6.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      312
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.4",
+     "name": "Cancellous Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "3.5 / 4 / 5 / 6.5"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      80
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.5",
+     "name": "Locking Cannulated Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4 / 5 / 6.5 / 7.3"
+      ]
+     ],
+     "img": [
+      520,
+      93
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.6",
+     "name": "Cannulated Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4 / 4.5 / 6.5 / 7 / 7.3"
+      ]
+     ],
+     "img": [
+      520,
+      421
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.7",
+     "name": "Headless Compression Screws, Partially Threaded",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2.5 / 3 / 3.5 / 4 / 4.5 / 5.5 / 6.5 / 7.5"
+      ]
+     ],
+     "img": [
+      520,
+      243
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.8",
+     "name": "Headless Compression Screws, Fully Threaded",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2.5 / 3 / 3.5 / 4 / 4.5 / 5.5 / 6.5 / 7.5"
+      ]
+     ],
+     "img": [
+      402,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.9",
+     "name": "PFNA-type Blades",
+     "specs": [
+      [
+       "Length (mm)",
+       "70–120 (5 mm steps)"
+      ]
+     ],
+     "img": [
+      325,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.10",
+     "name": "Gamma-type Lag Screw",
+     "specs": [
+      [
+       "Length (mm)",
+       "70–150 (5 mm steps)"
+      ]
+     ],
+     "img": [
+      442,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.11",
+     "name": "8 mm Proximal Cannulated Bolt",
+     "specs": [
+      [
+       "Length (mm)",
+       "70–150 (5 mm steps)"
+      ]
+     ],
+     "img": [
+      520,
+      195
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.12",
+     "name": "6.4 mm Proximal Cannulated Bolt",
+     "specs": [
+      [
+       "Length (mm)",
+       "50–150 (5 mm steps)"
+      ]
+     ],
+     "img": [
+      520,
+      199
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.13",
+     "name": "4.9 mm Locking Bolt",
+     "specs": [
+      [
+       "Length (mm)",
+       "22–60 (2 mm steps), 65, 75–120 (5 mm steps)"
+      ]
+     ],
+     "img": [
+      520,
+      235
+     ],
+     "illustration": true
+    },
+    {
+     "id": "7.14",
+     "name": "3.4 mm Locking Bolt",
+     "specs": [
+      [
+       "Length (mm)",
+       "22–60 (2 mm steps), 65, 75–100 (5 mm steps)"
+      ]
+     ],
+     "img": [
+      520,
+      235
+     ],
+     "illustration": true
+    },
+    {
+     "id": "7.15",
+     "name": "Interference Screws, Headless",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "6, 7, 8, 9, 10, 11"
+      ],
+      [
+       "Length (mm)",
+       "20, 25, 30, 38"
+      ],
+      [
+       "Material",
+       "Titanium, PEEK"
+      ]
+     ],
+     "img": [
+      494,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.16",
+     "name": "Interference Screws, with Head",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "6, 7, 8, 9, 10, 11"
+      ],
+      [
+       "Length (mm)",
+       "20, 25, 30, 38"
+      ],
+      [
+       "Material",
+       "Titanium, PEEK"
+      ]
+     ],
+     "img": [
+      520,
+      274
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.17",
+     "name": "Herbert Screws, Cannulated",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2.5 / 3 / 3.5 / 4 / 4.5 / 5.5 / 6.5"
+      ]
+     ],
+     "img": [
+      478,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.18",
+     "name": "Malleolar Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "3.5 / 4.5"
+      ],
+      [
+       "Length (mm)",
+       "18–60"
+      ],
+      [
+       "Material",
+       "Titanium, SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      76
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.19",
+     "name": "DHS / DCS Screws",
+     "specs": [
+      [
+       "Length (mm)",
+       "50–150 (5 mm steps)"
+      ]
+     ],
+     "img": [
+      520,
+      223
+     ],
+     "illustration": true
+    },
+    {
+     "id": "7.20",
+     "name": "Cross Head Screws, Locking",
+     "specs": [
+      [
+       "2.0 mm",
+       "6–30 mm"
+      ],
+      [
+       "2.4 mm",
+       "6–30 mm"
+      ],
+      [
+       "2.7 mm",
+       "6–40 mm"
+      ]
+     ],
+     "img": [
+      463,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.21",
+     "name": "Cross Head Screws, Non-Locking",
+     "specs": [
+      [
+       "1.5 mm",
+       "6–30 mm"
+      ],
+      [
+       "2.0 mm",
+       "6–30 mm"
+      ],
+      [
+       "2.4 mm",
+       "6–30 mm"
+      ],
+      [
+       "2.7 mm",
+       "6–40 mm"
+      ]
+     ],
+     "img": [
+      520,
+      404
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.22",
+     "name": "Anchor Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "3, 5"
+      ]
+     ],
+     "img": [
+      484,
+      298
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.23",
+     "name": "Self-Tapping Screws",
+     "specs": [
+      [
+       "Type",
+       "Cross head"
+      ],
+      [
+       "Diameter (mm)",
+       "1.5 / 2.0"
+      ],
+      [
+       "Length (mm)",
+       "4–25 (1 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      407,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.24",
+     "name": "Self-Drilling Screws",
+     "specs": [
+      [
+       "Type",
+       "Cross head"
+      ],
+      [
+       "Diameter (mm)",
+       "1.5 / 2.0"
+      ],
+      [
+       "Length (mm)",
+       "4–25 (1 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      339,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.25",
+     "name": "Emergency Screws",
+     "specs": [
+      [
+       "Type",
+       "Cross head"
+      ],
+      [
+       "Diameter (mm)",
+       "2.3"
+      ],
+      [
+       "Length (mm)",
+       "4–25 (1 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      504,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.26",
+     "name": "IMF Screws",
+     "specs": [
+      [
+       "Type",
+       "Cross head"
+      ],
+      [
+       "Diameter (mm)",
+       "1.5 / 2.0 / 4.0"
+      ],
+      [
+       "Length (mm)",
+       "7–20 (1 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      239
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.27",
+     "name": "Drill Bits for Maxillofacial Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.0, 1.2–2.2 (0.1 mm steps)"
+      ],
+      [
+       "Length (mm)",
+       "50–100"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      270,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.28",
+     "name": "Maxillofacial Screwdriver, Detachable",
+     "specs": [
+      [
+       "Shaft size (mm)",
+       "0.4, 0.5"
+      ],
+      [
+       "Shaft length (mm)",
+       "30–50"
+      ],
+      [
+       "Material",
+       "Stainless steel"
+      ]
+     ],
+     "img": [
+      520,
+      289
+     ],
+     "illustration": false
+    },
+    {
+     "id": "7.29",
+     "name": "Maxillofacial Screwdriver, Fixed",
+     "specs": [
+      [
+       "Shaft size (mm)",
+       "0.4, 0.5"
+      ],
+      [
+       "Shaft length (mm)",
+       "30–50"
+      ],
+      [
+       "Handle",
+       "Fibre"
+      ]
+     ],
+     "img": [
+      520,
+      158
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "name": "Craniomaxillofacial Plates",
+   "sub": "CMF, mandible and mesh",
+   "items": [
+    {
+     "id": "8.1",
+     "name": "Y Plate",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      347,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.2",
+     "name": "Double Y Plate",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      307
+     ],
+     "illustration": true
+    },
+    {
+     "id": "8.3",
+     "name": "X Plate",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      162
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.4",
+     "name": "H Plate",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      323,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.5",
+     "name": "Frame Plate, Rectangle",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      287
+     ],
+     "illustration": true
+    },
+    {
+     "id": "8.6",
+     "name": "Frame Plate, Square",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      387,
+      386
+     ],
+     "illustration": true
+    },
+    {
+     "id": "8.7",
+     "name": "T Plate",
+     "specs": [
+      [
+       "Holes",
+       "3+4, 3+6"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      516,
+      323
+     ],
+     "illustration": true
+    },
+    {
+     "id": "8.8",
+     "name": "Strut Plate",
+     "specs": [
+      [
+       "Holes",
+       "2 x 3, 2 x 4"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      234
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.9",
+     "name": "Strut Plate, Curved",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      212
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.10",
+     "name": "L Plate",
+     "specs": [
+      [
+       "Holes",
+       "2+3, 3+4, 4+6"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      274
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.11",
+     "name": "L Plate, Angled",
+     "specs": [
+      [
+       "Holes",
+       "2+3, 3+4, 4+6"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      262,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.12",
+     "name": "Mesh Plate",
+     "specs": [
+      [
+       "Thickness (mm)",
+       "0.6"
+      ],
+      [
+       "Size (mm)",
+       "50 x 50, 75 x 75, 100 x 100"
+      ]
+     ],
+     "img": [
+      478,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.13",
+     "name": "TMJ Condylar Plate",
+     "specs": [
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      241
+     ],
+     "illustration": true
+    },
+    {
+     "id": "8.14",
+     "name": "TMJ Condylar Reconstruction Plate",
+     "specs": [
+      [
+       "Holes",
+       "20, 24"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      240
+     ],
+     "illustration": true
+    },
+    {
+     "id": "8.15",
+     "name": "Orbital Plate",
+     "specs": [
+      [
+       "Holes",
+       "8, 10, 12"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      152
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.16",
+     "name": "Angle Plate, Mandible",
+     "specs": [
+      [
+       "Holes",
+       "3+3, 4+4"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      255
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.17",
+     "name": "Crescent Plate, Mandible",
+     "specs": [
+      [
+       "Holes",
+       "2+2, 3+3, 5, 7"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      253
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.18",
+     "name": "Straight Centre-Space Plate, Mandible",
+     "specs": [
+      [
+       "Holes",
+       "2+2, 3+3"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      244
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.19",
+     "name": "Adaptation Plate, Mandible",
+     "specs": [
+      [
+       "Holes",
+       "6, 12, 20, 24, 30"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      52
+     ],
+     "illustration": true
+    },
+    {
+     "id": "8.20",
+     "name": "Angle Reconstruction Plate, Mandible",
+     "specs": [
+      [
+       "Holes",
+       "12+4, 16+4, 20+4, 24+4"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      318
+     ],
+     "illustration": false
+    },
+    {
+     "id": "8.21",
+     "name": "Double Angle Reconstruction Plate, Mandible",
+     "specs": [
+      [
+       "Holes",
+       "12+4, 16+4, 20+4, 24+4"
+      ],
+      [
+       "System (mm)",
+       "1.5 non-locking; 2, 2.4, 2.7 locking"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      105
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "name": "Interlocking Nails",
+   "sub": "Femur, tibia and humerus",
+   "items": [
+    {
+     "id": "9.1",
+     "name": "PFNA2-type Nail, 130°",
+     "specs": [
+      [
+       "Short",
+       "Dia 9–12; length 180, 200, 240"
+      ],
+      [
+       "Long, L / R",
+       "Dia 9–14; length 260–420 (20 mm steps)"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      152
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.2",
+     "name": "PFNA-type Nail, 130°",
+     "specs": [
+      [
+       "Short",
+       "Dia 9–12; length 180, 200, 240"
+      ],
+      [
+       "Long, L / R",
+       "Dia 9–14; length 260–420 (20 mm steps)"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      313
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.3",
+     "name": "Proximal Femoral Nail (PFN), 130° / 135°",
+     "specs": [
+      [
+       "Short",
+       "Dia 9–13; length 180, 200, 220, 240"
+      ],
+      [
+       "Long, L / R",
+       "Dia 9–13; length 280–420 (20 mm steps)"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      152
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.4",
+     "name": "Femoral Reconstruction Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "9–13"
+      ],
+      [
+       "Length (mm)",
+       "280–460 (20 mm steps)"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      151,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.5",
+     "name": "Gamma-type Long Nail, 130°",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "10–14"
+      ],
+      [
+       "Length (mm)",
+       "240–440 (20 mm steps)"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      389
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.6",
+     "name": "Expert-type Tibia Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "8–13"
+      ],
+      [
+       "Length (mm)",
+       "240–460 (20 mm steps)"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      424
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.7",
+     "name": "Tibia Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "8–13"
+      ],
+      [
+       "Length (mm)",
+       "240–420 (20 mm steps)"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      51
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.8",
+     "name": "Femur Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "8–13"
+      ],
+      [
+       "Length (mm)",
+       "280–460 (20 mm steps)"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      165
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.9",
+     "name": "Antegrade Femoral Nail (AFN)",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "9–14"
+      ],
+      [
+       "Length (mm)",
+       "280–460 (20 mm steps)"
+      ],
+      [
+       "Side",
+       "Left / Right"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      55
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.10",
+     "name": "Humeral Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "7 / 8 / 9"
+      ],
+      [
+       "Length (mm)",
+       "140–320 (20 mm steps)"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      119
+     ],
+     "illustration": true
+    },
+    {
+     "id": "9.11",
+     "name": "Titanium Elastic Nail (TENS)",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.5 / 2 / 2.5 / 3 / 3.5 / 4 / 4.5 / 5"
+      ],
+      [
+       "Length (mm)",
+       "440"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      346,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.12",
+     "name": "Ender Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2 / 2.5 / 3 / 3.5 / 4 / 4.5 / 5"
+      ],
+      [
+       "Length (mm)",
+       "240–420 (20 mm steps)"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      510,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "9.13",
+     "name": "Rush Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2 / 2.5 / 3 / 3.5 / 4 / 4.5 / 5"
+      ],
+      [
+       "Length (mm)",
+       "100–420 (10 mm steps)"
+      ],
+      [
+       "Material",
+       "SS316L, titanium"
+      ]
+     ],
+     "img": [
+      445,
+      440
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "name": "Hip Prosthesis",
+   "sub": "Bipolar and unipolar",
+   "items": [
+    {
+     "id": "10.1",
+     "name": "Bipolar Hip Prosthesis, Fenestrated",
+     "specs": [
+      [
+       "Head dia. (mm)",
+       "37–57"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      143,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "10.2",
+     "name": "Bipolar Hip Prosthesis, Non-Fenestrated",
+     "specs": [
+      [
+       "Head dia. (mm)",
+       "37–57"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      145,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "10.3",
+     "name": "Austin Moore Hip Prosthesis",
+     "specs": [
+      [
+       "Head dia. (mm)",
+       "37–57"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      162,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "10.4",
+     "name": "Thompson Hip Prosthesis",
+     "specs": [
+      [
+       "Head dia. (mm)",
+       "37–57"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      157,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "10.5",
+     "name": "Lazcano Hip Prosthesis",
+     "specs": [
+      [
+       "Head dia. (mm)",
+       "37–57"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      146,
+      440
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "name": "Spine System",
+   "sub": "Cervical, thoracic and lumbar",
+   "items": [
+    {
+     "id": "11.1",
+     "name": "Anterior Cervical Plate (ACLP)",
+     "specs": [
+      [
+       "Holes",
+       "4, 6, 8"
+      ],
+      [
+       "Length (mm)",
+       "23–41 and 47–57 (2 mm steps), 60, 63, 66, 69, 72, 75, 80"
+      ]
+     ],
+     "img": [
+      194,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.2",
+     "name": "3.5 mm Anterior Cervical Screw",
+     "specs": [
+      [
+       "Length (mm)",
+       "12 / 14 / 16 / 18 / 20"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      124,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.3",
+     "name": "4 mm Anterior Cervical Screw",
+     "specs": [
+      [
+       "Length (mm)",
+       "12 / 14 / 16 / 18 / 20"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      391,
+      409
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.4",
+     "name": "Monoaxial Pedicle Screw",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4.5 / 5 / 5.5 / 6.5 / 7"
+      ],
+      [
+       "Length (mm)",
+       "25–60 (5 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      138
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.5",
+     "name": "Monoaxial Reduction Pedicle Screw",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4.5 / 5 / 5.5 / 6.5 / 7"
+      ],
+      [
+       "Length (mm)",
+       "25–60 (5 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      212,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.6",
+     "name": "Polyaxial Pedicle Screw",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4.5 / 5 / 5.5 / 6.5 / 7"
+      ],
+      [
+       "Length (mm)",
+       "25–60 (5 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      123,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.7",
+     "name": "Polyaxial Reduction Pedicle Screw",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4.5 / 5 / 5.5 / 6.5 / 7"
+      ],
+      [
+       "Length (mm)",
+       "25–60 (5 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      155,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.8",
+     "name": "Polyaxial Reduction Cannulated Screw",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4.5 / 5 / 5.5 / 6.5 / 7"
+      ],
+      [
+       "Length (mm)",
+       "25–60 (5 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      158,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.9",
+     "name": "Crosslink / Transverse Connector, Type 1",
+     "specs": [
+      [
+       "Length (mm)",
+       "35–42, 42–52, 52–62"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      342
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.10",
+     "name": "Crosslink / Transverse Connector, Type 2",
+     "specs": [
+      [
+       "Length (mm)",
+       "80 / 90 / 100 / 120 / 150 / 200"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      197
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.11",
+     "name": "Connecting Rod",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "5.5"
+      ],
+      [
+       "Length (mm)",
+       "80–400 (20 mm steps)"
+      ],
+      [
+       "Material",
+       "Titanium"
+      ]
+     ],
+     "img": [
+      520,
+      176
+     ],
+     "illustration": true
+    },
+    {
+     "id": "11.12",
+     "name": "Cervical Cage (ACIF)",
+     "specs": [
+      [
+       "Size (mm)",
+       "4 / 5 / 6 / 7 / 8 / 9 / 10"
+      ],
+      [
+       "Length x width (mm)",
+       "13 x 16"
+      ],
+      [
+       "Material",
+       "PEEK, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      261
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.13",
+     "name": "Lumbar Cage (PLIF)",
+     "specs": [
+      [
+       "Size (mm)",
+       "8 / 10 / 12 / 14 / 16"
+      ],
+      [
+       "Length (mm)",
+       "20 / 24 / 28 / 32"
+      ],
+      [
+       "Width (mm)",
+       "10"
+      ],
+      [
+       "Material",
+       "PEEK, titanium"
+      ]
+     ],
+     "img": [
+      520,
+      325
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.14",
+     "name": "Lumbar Cage (TLIF)",
+     "specs": [
+      [
+       "Size (mm)",
+       "8 / 10 / 12 / 14 / 16"
+      ],
+      [
+       "Length (mm)",
+       "24 / 28 / 32"
+      ],
+      [
+       "Material",
+       "PEEK, titanium"
+      ]
+     ],
+     "img": [
+      346,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "11.15",
+     "name": "Spine Mesh Cage",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "10–26 (2 mm steps)"
+      ],
+      [
+       "Length (mm)",
+       "60 / 70 / 80 / 90 / 100"
+      ],
+      [
+       "Material",
+       "PEEK, titanium"
+      ]
+     ],
+     "img": [
+      234,
+      440
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "name": "Pins, Wires and Staples",
+   "sub": "Temporary and definitive fixation",
+   "items": [
+    {
+     "id": "12.1",
+     "name": "Steinmann Pin",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "3 / 3.5 / 4 / 4.5 / 5 / 5.5 / 6 / 7 / 8"
+      ],
+      [
+       "Length (mm)",
+       "100–250"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      103
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.2",
+     "name": "Steinmann Pin, Positive Profile Thread",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "4–5, 4.5–5.5, 5–6, 5.5–6.5, 6–7, 6.5–8"
+      ],
+      [
+       "Length (mm)",
+       "100–250"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      35
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.3",
+     "name": "Steinmann Pin, Centre Thread (Denham)",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "3 / 3.5 / 4 / 4.5 / 5 / 5.5 / 6 / 7 / 8"
+      ],
+      [
+       "Length (mm)",
+       "100–250"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      340
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.4",
+     "name": "Drill Bits",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1–5"
+      ],
+      [
+       "Length (mm)",
+       "60–250"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      278
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.5",
+     "name": "Schanz Screw, Self-Tapping",
+     "specs": [
+      [
+       "Sizes",
+       "See size table"
+      ]
+     ],
+     "img": [
+      520,
+      36
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.6",
+     "name": "Schanz Screw, Self-Drilling",
+     "specs": [
+      [
+       "Sizes",
+       "See size table"
+      ]
+     ],
+     "img": [
+      411,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.7",
+     "name": "Schanz Screw, Tapered Thread",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "3.5 / 4.5 / 5 / 6"
+      ],
+      [
+       "Thread (mm)",
+       "20–80 (10 mm steps)"
+      ],
+      [
+       "Total (mm)",
+       "80, 100, 120, 140, 160, 180, 200, 220, 240"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      167
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.8",
+     "name": "Kirschner Wire",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "0.8 / 1 / 1.2 / 1.4 / 1.5 / 1.6 / 1.8 / 2 / 2.2 / 2.3 / 2.5 / 3"
+      ],
+      [
+       "Length (mm)",
+       "80 / 100 / 125 / 150 / 175 / 200 / 225 / 250 / 300"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      263
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.9",
+     "name": "Kirschner Wire, Fully Threaded",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.5 / 2 / 2.5"
+      ],
+      [
+       "Length (mm)",
+       "150 / 200"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      256
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.10",
+     "name": "Suture / Cerclage Wire",
+     "specs": [
+      [
+       "Gauge (mm)",
+       "16 (1.60), 18 (1.25), 20 (0.90), 22 (0.70), 24 (0.55), 26 (0.45), 28 (0.35), 30 (0.30) SWG"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      322
+     ],
+     "illustration": true
+    },
+    {
+     "id": "12.11",
+     "name": "Guide Wire for Tibia / Femur, Ball Tip",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2.5"
+      ],
+      [
+       "Length (mm)",
+       "900"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      231
+     ],
+     "illustration": true
+    },
+    {
+     "id": "12.12",
+     "name": "Gigli Saw Wire",
+     "specs": [],
+     "img": [
+      516,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.13",
+     "name": "Guide Wire for Cannulated Cancellous Screws",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.2 (4 mm screws), 2 (6.5 mm screws)"
+      ],
+      [
+       "Length (mm)",
+       "230"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      184
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.14",
+     "name": "Guide Wire for PFN Nail",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "2 / 2.5 / 3"
+      ],
+      [
+       "Length (mm)",
+       "400"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      183
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.15",
+     "name": "Ilizarov Wire, Bayonet Point",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.5 / 1.8"
+      ],
+      [
+       "Length (mm)",
+       "400"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      391
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.16",
+     "name": "Ilizarov Wire, Trocar Point",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.5 / 1.8"
+      ],
+      [
+       "Length (mm)",
+       "400"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      424
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.17",
+     "name": "Olive Wire, Bayonet Point",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.5 / 1.8"
+      ],
+      [
+       "Length (mm)",
+       "400"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      34
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.18",
+     "name": "Olive Wire, Trocar Point",
+     "specs": [
+      [
+       "Diameter (mm)",
+       "1.5 / 1.8"
+      ],
+      [
+       "Length (mm)",
+       "400"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      469,
+      424
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.19",
+     "name": "Epiphyseal Staple",
+     "specs": [
+      [
+       "Dia A (mm)",
+       "1.5 / 2 / 2.5"
+      ],
+      [
+       "Length B (mm)",
+       "16 / 22 / 26"
+      ],
+      [
+       "Length C (mm)",
+       "19"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      520,
+      311
+     ],
+     "illustration": false
+    },
+    {
+     "id": "12.20",
+     "name": "Coventry Staple",
+     "specs": [
+      [
+       "Dia D (mm)",
+       "2.5"
+      ],
+      [
+       "A / B (mm)",
+       "25 / 33"
+      ],
+      [
+       "C (mm)",
+       "5, 10, 15"
+      ],
+      [
+       "Material",
+       "SS316L"
+      ]
+     ],
+     "img": [
+      416,
+      440
+     ],
+     "illustration": false
+    }
+   ],
+   "note": "Also in this range: Cerclage Wire with Loop, and Guide Wire for Tibia / Femur, Plain (2.5 x 900 mm)."
+  },
+  {
+   "n": 13,
+   "name": "External Fixators",
+   "sub": "Rod, rail and Ilizarov systems",
+   "items": [
+    {
+     "id": "13.1",
+     "name": "Single Pin Clamp",
+     "specs": [],
+     "img": [
+      234,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.2",
+     "name": "Double Pin Clamp",
+     "specs": [],
+     "img": [
+      190,
+      299
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.3",
+     "name": "Rod to Rod Clamp",
+     "specs": [],
+     "img": [
+      520,
+      392
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.4",
+     "name": "Self-Holding Clamp",
+     "specs": [],
+     "img": [
+      520,
+      309
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.5",
+     "name": "Connecting Rod 11 mm, Carbon Fibre",
+     "specs": [
+      [
+       "Length (mm)",
+       "100–500 (50 mm steps)"
+      ]
+     ],
+     "img": [
+      520,
+      176
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.6",
+     "name": "Connecting Rod 11 mm, Stainless Steel",
+     "specs": [
+      [
+       "Length (mm)",
+       "100–500 (50 mm steps)"
+      ]
+     ],
+     "img": [
+      433,
+      419
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.7",
+     "name": "Transverse Clamp",
+     "specs": [],
+     "img": [
+      520,
+      315
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.8",
+     "name": "Small Single Pin Clamp",
+     "specs": [
+      [
+       "Size (mm)",
+       "4 x 2.5, 4 x 4"
+      ]
+     ],
+     "img": [
+      520,
+      363
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.9",
+     "name": "Small Open Single Pin Clamp",
+     "specs": [
+      [
+       "Size (mm)",
+       "4 x 2.5, 4 x 4"
+      ]
+     ],
+     "img": [
+      340,
+      202
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.10",
+     "name": "Connecting Rod 4 mm, Stainless Steel",
+     "specs": [
+      [
+       "Length (mm)",
+       "100–350 (50 mm steps)"
+      ]
+     ],
+     "img": [
+      433,
+      419
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.11",
+     "name": "Connecting Rod 4 mm, Carbon Fibre",
+     "specs": [
+      [
+       "Length (mm)",
+       "100–350 (50 mm steps)"
+      ]
+     ],
+     "img": [
+      520,
+      175
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.12",
+     "name": "Rail",
+     "specs": [
+      [
+       "Length (mm)",
+       "240, 300, 400"
+      ]
+     ],
+     "img": [
+      482,
+      104
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.13",
+     "name": "Central Clamp",
+     "specs": [],
+     "img": [
+      408,
+      216
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.14",
+     "name": "End Clamp",
+     "specs": [],
+     "img": [
+      408,
+      216
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.15",
+     "name": "Ball and Socket Clamp",
+     "specs": [],
+     "img": [
+      520,
+      198
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.16",
+     "name": "T Ball and Socket Clamp",
+     "specs": [],
+     "img": [
+      520,
+      312
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.17",
+     "name": "Swivel Clamp",
+     "specs": [],
+     "img": [
+      520,
+      306
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.18",
+     "name": "Graduated Swivel Clamp",
+     "specs": [],
+     "img": [
+      456,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.19",
+     "name": "Dyna Ring Clamp",
+     "specs": [],
+     "img": [
+      520,
+      393
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.20",
+     "name": "Template for End and Central Clamp",
+     "specs": [],
+     "img": [
+      483,
+      438
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.21",
+     "name": "Template for Swivel Clamp",
+     "specs": [],
+     "img": [
+      513,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.22",
+     "name": "Schanz Pin Guide",
+     "specs": [
+      [
+       "Length (mm)",
+       "32, 45, 60, 80, 100"
+      ]
+     ],
+     "img": [
+      352,
+      241
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.23",
+     "name": "Drill Bit Guide",
+     "specs": [
+      [
+       "Size (mm)",
+       "3.2 x 40 / 60 / 80; 4.8 x 40 / 60 / 80 / 120"
+      ]
+     ],
+     "img": [
+      351,
+      240
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.24",
+     "name": "Sandwich Plate",
+     "specs": [],
+     "img": [
+      520,
+      355
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.25",
+     "name": "Bolt for Sandwich Plate",
+     "specs": [],
+     "img": [
+      520,
+      226
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.26",
+     "name": "CD Unit",
+     "specs": [
+      [
+       "Length (mm)",
+       "40, 80"
+      ]
+     ],
+     "img": [
+      520,
+      300
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.27",
+     "name": "Allen Key, 6 mm",
+     "specs": [],
+     "img": [
+      520,
+      401
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.28",
+     "name": "Full Ring, Stainless Steel",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      324,
+      325
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.29",
+     "name": "Full Ring, Carbon Fibre",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      324,
+      325
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.30",
+     "name": "5/8 Ring, Stainless Steel",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      520,
+      365
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.31",
+     "name": "5/8 Ring, Carbon Fibre",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      517,
+      413
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.32",
+     "name": "Half Ring, Stainless Steel",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      520,
+      281
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.33",
+     "name": "Half Ring, Carbon Fibre",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      520,
+      328
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.34",
+     "name": "3/4 Ring, Carbon Fibre",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      511,
+      411
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.35",
+     "name": "1/4 Ring, Carbon Fibre",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      520,
+      194
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.36",
+     "name": "Italian Femoral Arch 90°, Stainless Steel",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      520,
+      157
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.37",
+     "name": "Italian Femoral Arch 90°, Carbon Fibre",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      520,
+      180
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.38",
+     "name": "Italian Femoral Arch 120°, Stainless Steel",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      520,
+      194
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.39",
+     "name": "Italian Femoral Arch 120°, Carbon Fibre",
+     "specs": [
+      [
+       "Size (mm)",
+       "100, 120, 140, 160, 180, 200, 240"
+      ]
+     ],
+     "img": [
+      292,
+      380
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.40",
+     "name": "Male Post",
+     "specs": [
+      [
+       "Holes",
+       "2, 3, 4"
+      ]
+     ],
+     "img": [
+      520,
+      150
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.41",
+     "name": "Female Post",
+     "specs": [
+      [
+       "Holes",
+       "2, 3, 4"
+      ]
+     ],
+     "img": [
+      520,
+      198
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.42",
+     "name": "Pin Block",
+     "specs": [
+      [
+       "Holes",
+       "1, 2, 3, 4"
+      ]
+     ],
+     "img": [
+      352,
+      142
+     ],
+     "illustration": true
+    },
+    {
+     "id": "13.43",
+     "name": "Hinge, Male",
+     "specs": [],
+     "img": [
+      483,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.44",
+     "name": "Hinge, Female",
+     "specs": [],
+     "img": [
+      520,
+      296
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.45",
+     "name": "Hinge, 90°",
+     "specs": [],
+     "img": [
+      484,
+      193
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.46",
+     "name": "Hinge Joint",
+     "specs": [],
+     "img": [
+      520,
+      259
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.47",
+     "name": "Short Connection Plate, Stainless Steel",
+     "specs": [
+      [
+       "Holes",
+       "2–10"
+      ]
+     ],
+     "img": [
+      520,
+      87
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.48",
+     "name": "Connection Plate, Carbon Fibre",
+     "specs": [
+      [
+       "Holes",
+       "2–10"
+      ]
+     ],
+     "img": [
+      520,
+      121
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.49",
+     "name": "Connection Plate with Threaded Ends",
+     "specs": [
+      [
+       "Holes",
+       "5, 7, 9, 11"
+      ]
+     ],
+     "img": [
+      391,
+      413
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.50",
+     "name": "Curved Plate",
+     "specs": [
+      [
+       "Holes",
+       "3, 4, 5, 6, 8"
+      ]
+     ],
+     "img": [
+      520,
+      252
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.51",
+     "name": "Twisted Plate",
+     "specs": [
+      [
+       "Holes",
+       "2, 3, 4"
+      ]
+     ],
+     "img": [
+      520,
+      158
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.52",
+     "name": "Threaded Socket",
+     "specs": [
+      [
+       "Length (mm)",
+       "20, 30, 40, 60"
+      ]
+     ],
+     "img": [
+      383,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.53",
+     "name": "Threaded Rod",
+     "specs": [
+      [
+       "Length (mm)",
+       "75, 100, 125, 150"
+      ]
+     ],
+     "img": [
+      520,
+      49
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.54",
+     "name": "Threaded Rod, Slotted",
+     "specs": [
+      [
+       "Length (mm)",
+       "75, 100, 125, 150"
+      ]
+     ],
+     "img": [
+      520,
+      367
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.55",
+     "name": "Telescopic Rod",
+     "specs": [
+      [
+       "Length (mm)",
+       "100, 150, 200, 250, 300"
+      ]
+     ],
+     "img": [
+      520,
+      154
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.56",
+     "name": "Graduated Telescopic Rod",
+     "specs": [
+      [
+       "Length (mm)",
+       "100, 150"
+      ]
+     ],
+     "img": [
+      520,
+      236
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.57",
+     "name": "Oblique Support",
+     "specs": [],
+     "img": [
+      475,
+      440
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.58",
+     "name": "Multi-Pin Fixation Clamp",
+     "specs": [],
+     "img": [
+      520,
+      285
+     ],
+     "illustration": false
+    },
+    {
+     "id": "13.59",
+     "name": "Corticotome",
+     "specs": [
+      [
+       "Tip width (mm)",
+       "7, 10, 15"
+      ]
+     ],
+     "img": [
+      520,
+      223
+     ],
+     "illustration": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "name": "Instrument Sets",
+   "sub": "Complete sets in graphics boxes",
+   "items": [
+    {
+     "id": "14.1",
+     "name": "DHS / DCS Instrument Set",
+     "specs": [],
+     "img": [
+      412,
+      466
+     ],
+     "illustration": false,
+     "contents": [
+      "Guide Wire with Threaded Tip, 2.5 mm Dia. & 230 mm Length x6",
+      "T-Handle with Quick Coupling",
+      "Direct Measuring Device",
+      "DHS Triple Reamer",
+      "Wrench for DHS Screws",
+      "DHS Impactor",
+      "Spare Teflon Tip for DHS Impactor x2",
+      "DHS Tap",
+      "Centering Sleeve for DHS Tap",
+      "DHS Triple Reamer for Short Barrel (optional)",
+      "Centering Sleeve for DHS Wrench",
+      "Coupling Screw for Inserting DHS Screw (for 2.5 mm Guide Wire) x2",
+      "Guide Shaft for Coupling Screw x2",
+      "Long Coupling Screw for DHS Screw Removal",
+      "Stylet",
+      "DCS Triple Reamer",
+      "DCS Angle Guide",
+      "Variable Angle Guide",
+      "Hexagonal Screwdriver 3.5 mm Tip",
+      "DHS Angle Guide – 135° (optional)",
+      "Drill Bit Ø4.3 mm, for DHS/DCS Safety Locking Plates x2",
+      "4.3 mm Drill Sleeve for DHS/DCS Safety Lock Plates x2"
+     ]
+    },
+    {
+     "id": "14.2",
+     "name": "Austin Moore Hip Prosthesis Instrument Set",
+     "specs": [],
+     "img": [
+      551,
+      298
+     ],
+     "illustration": true,
+     "contents": [
+      "Murphy Lane Bone Skid",
+      "Measuring Gauge For Prosthesis 37 mm to 55 mm",
+      "Moore Hollow Chisel",
+      "Hammer 500 Grams",
+      "Bone File Flat Extended",
+      "Impactor, Nylon Faced x2",
+      "Judet Auger Extractor",
+      "Inserter Rod",
+      "Hammer for Inserter Rod",
+      "Inserter Rod Handle",
+      "Rasp for Austin Moore",
+      "Rasp for Thompson",
+      "Tommy Bar for Austin Moore Rasp",
+      "Tommy Bar for Thompson Rasp",
+      "Extractor Hook-1",
+      "Extractor Hook-2",
+      "Extractor Hook-3",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.3",
+     "name": "Femur / Tibia Interlocking Nail Instrument Set",
+     "specs": [],
+     "img": [
+      499,
+      470
+     ],
+     "illustration": false,
+     "contents": [
+      "Mechanical Distal Jig for Femur with Handle",
+      "Mechanical Distal Jig for Tibia with Handle",
+      "Proximal Jig Common for Tibia and Femur",
+      "Spanner 17 mm",
+      "Nail Holding Bolt",
+      "Guide Rod Cannulated",
+      "Ram",
+      "Driving Head",
+      "Holding Forceps for Guide Wire",
+      "Drill Sleeve, for 3.2 mm Drill Bit",
+      "Protection Sleeve",
+      "Trocar",
+      "Drill Sleeve for 4 mm Drill Bit",
+      "Tissue Protector",
+      "Bone Awl",
+      "Drill Bit 3.2 mm x 250 mm for Jacobs Chuck",
+      "Drill Bit 4 mm x 250 mm for Jacobs Chuck",
+      "Screwdriver Hexagonal Extra Long, 3.5 mm Tip for 4.9 mm Locking Bolt",
+      "Depth Gauge, Measuring up to 110 mm",
+      "Medullary Tube",
+      "Guide Wire Plain",
+      "Guide Wire with Ball Tip",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.4",
+     "name": "PFNA-type Nail Instrument Set",
+     "specs": [],
+     "img": [
+      325,
+      466
+     ],
+     "illustration": false,
+     "contents": [
+      "Screwdriver Hex SW2.5",
+      "Proximal Hollow Drill",
+      "Proximal Hollow Position Stopper",
+      "Drill Bit Ø4.3",
+      "Drill Sleeve x3",
+      "Depth Gauge 70-120 mm",
+      "Nut Screwdriver",
+      "Wrench",
+      "Guide Sleeve x2",
+      "Cannulated Screwdriver",
+      "Tail Cannulated Screwdriver",
+      "Tissue Protection Plate",
+      "Quick Coupling T-handle",
+      "Awl",
+      "Guide Wire Holder",
+      "Distal Position Lock",
+      "Position Drill",
+      "Position Rod",
+      "Position Drill Bit",
+      "Nail Removal Rod",
+      "Depth Gauge 0-100 mm",
+      "Blade Screw Device",
+      "Reduction Rod",
+      "Flexible Reamer Bar",
+      "Threaded K-Wire x4",
+      "End Cap Guide",
+      "Template for Development",
+      "Reamer Head 8.5-13 mm",
+      "Main Pin Impactor",
+      "Long Nail Distal Guide Bar",
+      "Saw Blade",
+      "Screwdriver",
+      "Long Nail",
+      "Distal Guide Bar",
+      "Slide Hammer",
+      "Connector",
+      "Long Nail Distal Screw Location Device",
+      "Olive Guide Wire",
+      "Aluminium Box",
+      "Open Wrench",
+      "Hex Key Large",
+      "Hex Key Small",
+      "Distal Guide Device 180°",
+      "Distal Guide Device 90° 180°/240°",
+      "Distal Guide Device 240°",
+      "Proximal Guide Device",
+      "Hammer",
+      "Handle",
+      "Bolt"
+     ]
+    },
+    {
+     "id": "14.5",
+     "name": "Herbert Screw Instrument Set",
+     "specs": [],
+     "img": [
+      611,
+      464
+     ],
+     "illustration": false,
+     "contents": [
+      "Cannulated Screwdriver quick hex.tip 1.7 x 80 mm",
+      "Cannulated Screwdriver quick tip 2.5 x Ø5 x 130 mm",
+      "Screwdriver quick tip hexagonal Ø1.7 x Ø4 x 52 mm",
+      "Screwdriver quick tip 2.5 x Ø5 x 130 mm",
+      "Soft screwdriver cannulated quick small",
+      "Ø2 mm drill sleeve (Herbert)",
+      "Drill sleeve guide Ø 2.5 mm (Herbert)",
+      "Ø3.2 mm drill sleeve (Herbert)",
+      "Ø4.5 mm drill sleeve (Herbert)",
+      "Ø1 mm Kirschner sleeve (Herbert)",
+      "Ø1.5 mm Kirschner sleeve (Herbert)",
+      "Ø5.5 mm Herbert screw sleeve",
+      "Length measuring device - cann. Herbert screw",
+      "Penset small",
+      "K-wire tube Ø10 x Ø8 x 160 mm",
+      "Kirschner wire trocar point 1 x 130 mm",
+      "Kirschner wire trocar point 1.5 x 130 mm",
+      "Cannulated drill 2 x 1.1 x 20 x 100 mm",
+      "Cannulated drill Ø 2.5 x 1.1 x 2.7 x 100 mm",
+      "Cannulated drill Ø 3.2 x 1.6 x 50 x 150",
+      "Cannulated drill Ø 4.5 x 1.6 x 15 x 150 mm"
+     ]
+    },
+    {
+     "id": "14.6",
+     "name": "Small Fragment Instrument Set (3.5 mm locking)",
+     "specs": [],
+     "img": [
+      491,
+      470
+     ],
+     "illustration": false,
+     "contents": [
+      "Allen Key for Drill Bit Stopper",
+      "Countersink for 3.5/4 mm Screws",
+      "Depth Gauge Measuring range up to 60 mm",
+      "Double Drill Sleeve (Universal Drill Sleeve) 2.5/3.5 mm",
+      "Double Drill Sleeve (Universal Drill Sleeve) 2.7/4.0 mm",
+      "Drill Bit 2.5 mm x 125 mm, Quick Coupling x2",
+      "Drill Bit 3.5 mm x 130 mm, Quick Coupling x2",
+      "Drill Bit 2.8 mm x 165 mm with Stopper, Quick Coupling x2",
+      "Drill Guide 3.5 mm for Neutral and Load Position",
+      "Guide Sleeve for 1.2 mm K Wires",
+      "Guide Wire Threaded Trocar 1.2 mm x 280 mm x5",
+      "Hohmann Retractor 12 mm x2",
+      "Insert Drill Sleeve 3.5/2.5 mm",
+      "Periosteal Elevator Fibre Handle 10 mm x2",
+      "Plate Bender x2",
+      "Plate Bending Template x2",
+      "Reduction Forceps Pointed Speed Lock 190 mm",
+      "Reduction Forceps Serrated Speed Lock 190 mm",
+      "Self Centering Bone Holding Forceps Speed Lock 190 mm x2",
+      "Screw Extraction T Handle for 3.5 mm Screws",
+      "Screw Holding Forceps",
+      "Screwdriver Hexagonal, Holding Sleeve, 2.5 mm Tip",
+      "Screwdriver Torque for 3.5 mm Locking Screws",
+      "Screwdriver Quick Coupling for 3.5 mm Locking & 3.5 mm Cortical Screws",
+      "Sharp Hook",
+      "T Handle Quick Coupling",
+      "Tap T Handle for 3.5 mm Cortical Screws",
+      "Tap T Handle for 4 mm Cancellous Screws",
+      "Threaded Drill Guide 3.5 for Drill Bit 2.8 mm x3",
+      "Trephine T Handle",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.7",
+     "name": "Large Fragment Instrument Set (5.0 mm locking)",
+     "specs": [],
+     "img": [
+      551,
+      297
+     ],
+     "illustration": true,
+     "contents": [
+      "Allen Key for Drill Bit Stopper",
+      "Countersink for 4.5/6.5 mm Screws",
+      "Depth Gauge Measuring range up to 110 mm",
+      "Double Drill Sleeve (Universal Drill Sleeve) 3.2/4.5 mm",
+      "Double Drill Sleeve (Universal Drill Sleeve) 3.2/6.5 mm",
+      "Drill Bit 3.2 mm x 130 mm Quick Coupling x2",
+      "Drill Bit 4.5 mm x 130 mm Quick Coupling x2",
+      "Drill Bit 4.3 mm x 220 mm with Stopper, Quick Coupling x2",
+      "Drill Guide 4.5 mm for Neutral and Load Position",
+      "Guide Sleeve for 2 mm K Wires",
+      "Guide Wire Threaded Trocar 2 mm x 280 mm x5",
+      "Hohmann Retractor 25 mm x2",
+      "Insert Drill sleeve 4.5/3.2 mm",
+      "Periosteal Elevator Fibre Handle 5 mm",
+      "Periosteal Elevator Fibre Handle 10 mm",
+      "Plate Bender x2",
+      "Plate Bending Template x3",
+      "Reduction Forceps Pointed Ratchet Lock 200 mm",
+      "Reduction Forceps Serrated Ratchet Lock 200 mm",
+      "Self Centering Bone Holding Forceps Speed Lock 250 mm x2",
+      "Screw Extraction T Handle for 5 mm Screws",
+      "Screw Holding Forceps",
+      "Screwdriver Hexagonal, Holding Sleeve, 3.5 mm Tip",
+      "Screwdriver Torque for 5 mm Locking Screws",
+      "Screwdriver Quick Coupling for 5 mm Locking & 4.5 mm Cortical Screws",
+      "Sharp Hook",
+      "T Handle Quick Coupling",
+      "Tap for 4.5 mm Cortical Screws, Quick Coupling",
+      "Tap for 6.5 mm Cancellous Screws, Quick Coupling",
+      "Threaded Drill Guide 5 mm for Drill Bit 4.3 mm x3",
+      "Trephine T Handle",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.8",
+     "name": "4.0 mm Cannulated Screw Instrument Set",
+     "specs": [],
+     "img": [
+      640,
+      448
+     ],
+     "illustration": false,
+     "contents": [
+      "Cannulated Countersink T Handle 6 mm Head, Length 150 mm",
+      "Cannulated Drill Bit Plain Shank 2.7 mm, Length 160 mm",
+      "Cannulated Drill Bit Plain Shank 3.5 mm, Length 160 mm",
+      "Cannulated Hexagonal Screwdriver 2.5 mm Tip",
+      "Cannulated Tap T handle, 4.0 mm, Length 150 mm",
+      "Direct Measuring Device Cannulated",
+      "Drill and Tap Sleeve (1.2 mm Drill and 3.5 mm Tap)",
+      "Drill and Tap Sleeve (2.5 mm Drill and 4.0 mm Tap)",
+      "Drill Guide with Stop with two inserts 3.5 mm/2.7 mm",
+      "Screws Washer Hanger",
+      "Quick Coupling Handle",
+      "Stylet 1.2 mm, Length 280 mm",
+      "Threaded Guide Wire 1.2 mm x 150 mm x5",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.9",
+     "name": "Broken Screw Removal Set",
+     "specs": [],
+     "img": [
+      549,
+      463
+     ],
+     "illustration": false,
+     "contents": [
+      "Hexagonal Screwdriver Shaft Quick Coupling for 2.4/2.7 mm Screws",
+      "Hexagonal Screwdriver Shaft Quick Coupling for 3.5 mm Screws",
+      "Hexagonal Screwdriver Shaft Quick Coupling for 4.5/5 mm Screws",
+      "Slotted Screwdriver Shaft Quick Coupling Small",
+      "Slotted Screwdriver Shaft Quick Coupling Large",
+      "Countersink Quick Coupling for 2.4/2.7 mm Screws",
+      "Countersink Quick Coupling for 3.5 mm Screws",
+      "Countersink Quick Coupling for 4.5/5 mm Screws",
+      "Conical Extraction T Handle for 3.5 mm Screws",
+      "Conical Extraction T Handle for 4.5/5 mm Screws",
+      "Broken Screw Removal Hollow Mill Shaft for 2.7 mm Screws",
+      "Broken Screw Removal Hollow Mill Shaft for 3.5 mm Screws",
+      "Broken Screw Removal Hollow Mill Shaft for 4.5/5 mm Screws",
+      "Handle for Hollow Mill Shaft",
+      "Broken Screw Head Removal Forceps Speed Lock",
+      "Broken Screw Head Removal Forceps Ratchet Lock",
+      "Broken Screw Removal T Handle",
+      "Quick Coupling Handle",
+      "Bone Gouge Fibre Handle 10 mm",
+      "Sharp Hook",
+      "Screws Impactor Shaft Quick Coupling Small",
+      "Screws Impactor Shaft Quick Coupling Medium",
+      "Screws Impactor Shaft Quick Coupling Large",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.10",
+     "name": "Bipolar Hip Instrument Set",
+     "specs": [],
+     "img": [
+      551,
+      298
+     ],
+     "illustration": true,
+     "contents": [
+      "Murphy Lane Bone Skid",
+      "Impactor, Nylon Faced",
+      "Bone Hammer With Fibre Handle 500 grams",
+      "Bipolar Rasp With Tommy Bar",
+      "Tommy Bar for Bipolar",
+      "Moore Hollow Chisel",
+      "Measuring Gauge For Prosthesis 37 mm to 55 mm",
+      "Judet Auger Extractor",
+      "Inserter Rod",
+      "Hammer for Inserter Rod",
+      "Inserter Rod Handle",
+      "Extractor Hook-1",
+      "Extractor Hook-2",
+      "Extractor Hook-3",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.11",
+     "name": "Gamma-type Nail Instrument Set",
+     "specs": [],
+     "img": [
+      551,
+      297
+     ],
+     "illustration": true,
+     "contents": [
+      "Distal Jig",
+      "Distal Jig Handle",
+      "Proximal Jig 130 Degree",
+      "Conical Bolt (Nail Holding Bolt)",
+      "Driving Head",
+      "Solid Hammer",
+      "Proximal Sleeve Threaded With Nut",
+      "Slotted Hammer",
+      "Gamma Screw Introducer",
+      "Bending Rod 5 mm",
+      "Gamma Nail Extractor",
+      "Trocar for Proximal Jig Holes",
+      "Drill Sleeve",
+      "Protection Sleeve",
+      "Trocar for Distal Jig Holes",
+      "Wire Sleeve",
+      "Ram Rod",
+      "Screwdriver for 4.9 mm Locking Bolt",
+      "Gamma Nail Screw Cap Removal",
+      "Depth Gauge up to 110 mm",
+      "Guide Wire 3 mm x2",
+      "Medullary Tube",
+      "Measuring Gauge",
+      "Conical Bolt (Nail Holding Bolt) Tightener",
+      "Solapur Sleeve",
+      "Wire Sleeve for Solapur Sleeve",
+      "Guide Wire Holding Forceps",
+      "Proximal Reamer 15 mm",
+      "Gamma Screw Reamer",
+      "Quick Coupling Handle",
+      "Drill Bit 4 mm x 300 mm x2",
+      "Bone Awl Cannulated",
+      "Measuring Scale",
+      "Tissue Protector",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.12",
+     "name": "Headless Screw Instrument Set",
+     "specs": [],
+     "img": [
+      640,
+      420
+     ],
+     "illustration": false,
+     "contents": [
+      "Cannulated Screwdriver for 2.5 mm Herbert Screw (1.5 mm Tip)",
+      "Cannulated Screwdriver for 3.5 mm Herbert Screw (2.0 mm Tip)",
+      "Cannulated Screwdriver for 4.0 mm Herbert Screw (2.5 mm Tip)",
+      "Cannulated Screwdriver for 4.5 mm Herbert Screw (2.5 mm Tip)",
+      "Cannulated Screwdriver for 5.5 mm Herbert Screw (3.0 mm Tip)",
+      "Cannulated Drill Bit, 2.0 mm x2",
+      "Cannulated Drill Bit, 2.7 mm x2",
+      "Cannulated Drill Bit, 3.2 mm x2",
+      "Cannulated Drill Bit, 3.5 mm x2",
+      "Cannulated Drill Bit, 4.5 mm x2",
+      "Drill and K Wire Guide (2 mm Drill Guide, 0.8 mm K wire Guide)",
+      "Drill and K Wire Guide (2.7 mm Drill Guide, 1.2 mm K wire Guide)",
+      "Drill and K Wire Guide (3.2 mm Drill Guide, 1.2 mm K wire Guide)",
+      "Drill and K Wire Guide (3.5 mm Drill Guide, 1.4 mm K wire Guide)",
+      "Drill and K Wire Guide (4.5 mm Drill Guide, 1.5 mm K wire Guide)",
+      "Guide Wire, 0.8 mm x5",
+      "Guide Wire, 1.2 mm x10",
+      "Guide Wire, 1.4 mm x5",
+      "Guide Wire, 1.5 mm x5",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.13",
+     "name": "Humeral Nail Instrument Set",
+     "specs": [],
+     "img": [
+      495,
+      462
+     ],
+     "illustration": false,
+     "contents": [
+      "Jig for Humerus Nail",
+      "Conical Bolt for Jig",
+      "Protection Sleeve",
+      "Trocar",
+      "Drill Sleeve",
+      "Depth Gauge measuring up to 110 mm",
+      "Screwdriver",
+      "Bone Awl Cannulated",
+      "Spanner",
+      "Rod Handle",
+      "Rod",
+      "Ram",
+      "2 mm Guide Wire x2",
+      "Drill Bit, 2.7 mm x 225 mm x2",
+      "Reamer T handle Cannulated 6 mm",
+      "Reamer T handle Cannulated 7 mm",
+      "Reamer T handle Cannulated 8 mm",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.14",
+     "name": "Titanium Elastic Nail (TENS) Instrument Set",
+     "specs": [],
+     "img": [
+      497,
+      466
+     ],
+     "illustration": false,
+     "contents": [
+      "F Tool Bar Small for Reduction",
+      "Threaded Rod for F Tool Bar x3",
+      "Elastic Nail Impactor Oblique 4.5 mm",
+      "Elastic Nail Impactor 2.0 mm",
+      "Elastic Nail Impactor 2.5 mm",
+      "Elastic Nail Impactor 3.0 mm",
+      "Elastic Nail Impactor 3.5 mm",
+      "Elastic Nail Impactor 4.0 mm",
+      "Double Drill Guide 3.2/4.5 mm",
+      "Drill Bit 3.2 x 200 mm x2",
+      "Drill Bit 3.5 x 200 mm x2",
+      "Extraction Plier for TENS Nail",
+      "Extractor Rod",
+      "Bone Awl",
+      "Hammer Fibre Handle 500 grams",
+      "Pin Wrench 4.5 x 120 mm",
+      "Slide Hammer",
+      "Nail Cutter 14 inches",
+      "TENS Nail Inserter, T Handle with Chuck and Key",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.15",
+     "name": "Mini Fragment Instrument Set (2.4 / 2.7 mm)",
+     "specs": [],
+     "img": [
+      640,
+      409
+     ],
+     "illustration": false,
+     "contents": [
+      "2.4 mm Threaded Drill Guide for 1.8 mm Drill Bit x2",
+      "2.7 mm Threaded Drill Guide for 2 mm Drill Bit x2",
+      "Countersink Coupling Shaft",
+      "Depth Gauge for 2 / 2.4 mm Screws",
+      "Depth Gauge for 2.7 mm Screws",
+      "Double Drill Sleeve (Universal Drill Sleeve) 1.8/2.4 mm",
+      "Double Drill Sleeve (Universal Drill Sleeve) 2.0/2.7 mm",
+      "Drill Bit 1.8 x 100 mm, Quick Coupling x2",
+      "Drill Bit 2 x 100 mm, Quick Coupling x2",
+      "Drill Bit 2.4 x 100 mm, Quick Coupling x2",
+      "Drill Bit 2.7 x 100 mm, Quick Coupling x2",
+      "Hohmann Retractor 6 mm",
+      "Kirschner Wire 1.8 x 150 mm x5",
+      "Plate Bender x2",
+      "Periosteal Elevator Fibre Handle",
+      "Plate and Bone Holding Forceps Ratchet Lock-Type 1",
+      "Plate and Bone Holding Forceps Ratchet Lock-Type 2",
+      "Reduction Forceps Pointed Tip Ratchet Lock",
+      "Reduction Forceps Serrated Tip Ratchet Lock",
+      "Screwdriver Hexagonal, Holding Sleeve, for 2.7 mm Locking Screws",
+      "Screwdriver Torque for 2.4/2.7 mm Locking Screws",
+      "Screwdriver Quick Coupling for 2.7 mm Locking Screws",
+      "Sharp Hook",
+      "T Handle Quick Coupling",
+      "Tap for 2.4 mm Screws, Quick Coupling",
+      "Tap for 2.7 mm Screws, Quick Coupling",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.16",
+     "name": "Kuntscher Nail (K-Nail) Instrument Set",
+     "specs": [],
+     "img": [
+      297,
+      464
+     ],
+     "illustration": false,
+     "contents": [
+      "Bone Awl Curved, Diamond Pointed",
+      "Bone Awl Straight, Diamond Pointed",
+      "Driver for K-Nail",
+      "Extractor Set with Ram Rod Handle and Hook",
+      "Guide Wire 2 mm",
+      "Guide Wire 2.5 mm",
+      "Guide Wire 3 mm",
+      "Guide Wire 3.5 mm",
+      "Guide Wire 4 mm",
+      "Guide Wire 4.5 mm",
+      "Impactor for K-Nail",
+      "Measuring Gauge",
+      "Reamer, Solid 6 mm",
+      "Reamer, Solid 7 mm",
+      "Reamer, Solid 8 mm",
+      "Reamer, Solid 9 mm",
+      "Reamer, Solid 10 mm",
+      "Reamer, Solid 11 mm",
+      "Reamer, Solid 12 mm",
+      "Spare Hook",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.17",
+     "name": "6.5 mm Cannulated Screw Instrument Set",
+     "specs": [],
+     "img": [
+      356,
+      466
+     ],
+     "illustration": false,
+     "contents": [
+      "Parallel Wire Guide",
+      "Protection Sleeve",
+      "Cannulated Hexagonal Screwdriver 3.5 mm Tip",
+      "T Handle Cannulated Tap 6.5 mm, Length 230 mm",
+      "T handle Countersink",
+      "Direct Measuring Device",
+      "Cannulated Drill Bit 4.5 mm, Length 230 mm",
+      "Stylet 1.8 mm, Length 280 mm",
+      "Guide Wire with Threaded Tip Dia 1.8 mm, Length 230 mm x5",
+      "Drill and Tap Sleeve (4.5 mm Drill and 6.5 mm Tap)",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.18",
+     "name": "Spine Instrument Set",
+     "specs": [],
+     "img": [
+      551,
+      297
+     ],
+     "illustration": true,
+     "contents": [
+      "Spine Distractor",
+      "Spine Rod Bender",
+      "Spine Rod Holder",
+      "Spine Rod Compressor",
+      "Plate Bender",
+      "Screw Holder (Anti-torque Sleeve)",
+      "Pedicle Screw Extractor",
+      "Pedicle Sound",
+      "Starter Awl (for making holes for screws) x2",
+      "PolyAxial Screwdriver",
+      "MonoAxial Screwdriver",
+      "Pedicle Awl Straight with Stopper",
+      "Screwdriver for Offset Screw (Nut)",
+      "Bone Tap T Handle 4 mm",
+      "Bone Tap T Handle 4.5 mm",
+      "Bone Tap T Handle 5.5 mm",
+      "Screw Holder for Offset Screw (Nut)",
+      "Spine Rod Pusher Straight",
+      "Spine Rod Pusher Curved",
+      "Probe Straight",
+      "Probe Curved",
+      "Graphics Aluminium Box with Silicone Fittings"
+     ]
+    },
+    {
+     "id": "14.19",
+     "name": "UBE (Unilateral Biportal Endoscopic) Spine Instrument Set",
+     "specs": [],
+     "img": [
+      283,
+      470
+     ],
+     "illustration": false,
+     "contents": [
+      "Casing (5 level) 15 x 200 mm",
+      "Reamer 8 mm",
+      "Cage adjustment lever 6 x 200 mm",
+      "Root Retractor 8 x 108 mm",
+      "Root Retractor 4 x 108 mm",
+      "Root Retractor 8 x 108 mm Left",
+      "Root Retractor 8 x 108 mm Right",
+      "Suction 3 mm",
+      "Suction 4 mm",
+      "Suction 5 mm",
+      "Suction 3 mm (side suction)",
+      "Osteotome 5 mm (straight)",
+      "Osteotome 5 mm (curved)",
+      "Ball Head Root Stripper 6 mm (straight)",
+      "Ball Head Root Stripper 6 mm (slightly curved)",
+      "Ball Head Root Stripper 6 mm (curved)",
+      "Expander 7 x 200 mm",
+      "Expander 5 x 150 mm",
+      "Expander 11 x 150 mm",
+      "Expander 13 x 150 mm",
+      "Expander 15 x 150 mm",
+      "Root Stripper 3 mm double head straight-curved",
+      "Root Stripper 4 mm double head straight-curved",
+      "Root Stripper 5.5 mm double head straight-curved",
+      "Root Stripper 3 mm double head curved",
+      "Root Stripper 4 mm double head curved",
+      "Root Stripper 5.5 mm double head curved",
+      "Bone grafting funnel 7.5 x 165 mm",
+      "Muscle Detacher 125 mm",
+      "Sterilization Case"
+     ]
+    }
+   ],
+   "note": ""
+  }
+ ]
+}
